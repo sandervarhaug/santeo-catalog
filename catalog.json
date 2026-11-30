@@ -25,7 +25,7 @@
                                               "text":  "Ping-pong repeats that darken and step back while you play, with tape-style Warp."
                                           }
                                       ],
-                         "version":  "0.5.1",
+                         "version":  "0.5.2",
                          "releaseDate":  "2026-11-30",
                          "icon":  "icons/typhon.png",
                          "accent":  "#e8743b",
@@ -35,9 +35,9 @@
                                      ],
                          "downloads":  {
                                            "win":  {
-                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/typhon-distortion-v0.5.1/typhon-distortion-0.5.1-win64.zip",
-                                                       "sha256":  "d19d531f34b66b6737fc0abc57bd0ac2ec539b56c3d80e7097a7abc23ae82bda",
-                                                       "sizeBytes":  7204330
+                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/typhon-distortion-v0.5.2/typhon-distortion-0.5.2-win64.zip",
+                                                       "sha256":  "2e029e7fe8cc8f61a68f607a23ef18eed0e59ba4f3105b5ff026400ac775a19f",
+                                                       "sizeBytes":  7879446
                                                    }
                                        },
                          "vst3Bundle":  "Typhon Distortion.vst3",
@@ -51,6 +51,13 @@
                          "polarOrganizationId":  "5614bc79-7695-4518-ba1f-e06583a0f1e2",
                          "polarBenefitId":  "cce60ef7-f51c-4368-87e5-f9250f5ff179",
                          "changelog":  [
+                                           {
+                                               "version":  "0.5.2",
+                                               "date":  "2026-11-30",
+                                               "notes":  [
+                                                             "New app icon: the standalone Typhon app now shows the Typhon artwork on the desktop and taskbar."
+                                                         ]
+                                           },
                                            {
                                                "version":  "0.5.1",
                                                "date":  "2026-11-30",
