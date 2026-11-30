@@ -35,8 +35,8 @@
                                      ],
                          "downloads":  {
                                            "win":  {
-                                                       "url":  "",
-                                                       "sha256":  "ad8dc79c0e64083fd2735748611f2be3f4d71f6ef09752b89b2dbe7d39c068dc",
+                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/typhon-distortion-v0.5.0/typhon-distortion-0.5.0-win64.zip",
+                                                       "sha256":  "b452772a2e20ef3431c9586d73a81e3efb95ee5dcb49367516bae09f5e4ddf58",
                                                        "sizeBytes":  7201438
                                                    }
                                        },
