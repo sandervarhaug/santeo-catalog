@@ -25,7 +25,7 @@
                                               "text":  "Ping-pong repeats that darken and step back while you play, with tape-style Warp."
                                           }
                                       ],
-                         "version":  "0.5.0",
+                         "version":  "0.5.1",
                          "releaseDate":  "2026-11-30",
                          "icon":  "icons/typhon.png",
                          "accent":  "#e8743b",
@@ -35,17 +35,29 @@
                                      ],
                          "downloads":  {
                                            "win":  {
-                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/typhon-distortion-v0.5.0/typhon-distortion-0.5.0-win64.zip",
-                                                       "sha256":  "b452772a2e20ef3431c9586d73a81e3efb95ee5dcb49367516bae09f5e4ddf58",
-                                                       "sizeBytes":  7201438
+                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/typhon-distortion-v0.5.1/typhon-distortion-0.5.1-win64.zip",
+                                                       "sha256":  "d19d531f34b66b6737fc0abc57bd0ac2ec539b56c3d80e7097a7abc23ae82bda",
+                                                       "sizeBytes":  7204330
                                                    }
                                        },
                          "vst3Bundle":  "Typhon Distortion.vst3",
                          "standaloneExe":  "Typhon Distortion.exe",
                          "requiresLicense":  true,
-                         "checkoutUrl":  "",
-                         "lemonSqueezyProductId":  null,
+                         "price":  {
+                                       "amount":  29,
+                                       "currency":  "USD"
+                                   },
+                         "checkoutUrl":  "https://buy.polar.sh/polar_cl_jI06AjWT9lY42KVbQi2ub2YviIlOCQGPSjnOr04fvnT",
+                         "polarOrganizationId":  "5614bc79-7695-4518-ba1f-e06583a0f1e2",
+                         "polarBenefitId":  "cce60ef7-f51c-4368-87e5-f9250f5ff179",
                          "changelog":  [
+                                           {
+                                               "version":  "0.5.1",
+                                               "date":  "2026-11-30",
+                                               "notes":  [
+                                                             "Typhon now checks its license key itself. Without an activated key it runs in demo mode: a short silence every 45 seconds."
+                                                         ]
+                                           },
                                            {
                                                "version":  "0.5.0",
                                                "date":  "2026-11-30",
