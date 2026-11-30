@@ -1,0 +1,59 @@
+{
+    "schema":  1,
+    "products":  [
+                     {
+                         "id":  "typhon-distortion",
+                         "name":  "Typhon Distortion",
+                         "category":  "Distortion",
+                         "tagline":  "Amp, fuzz and beyond: distortion that moves in time.",
+                         "description":  "An experimental amp, fuzz and beyond distortion that moves in time. Choose a Character, open the Portal, set the Time, and add Echo. Six characters, from a classic amp and speaker cab to wavefolding chaos, with tempo-synced motion and ping-pong echo built in.",
+                         "features":  [
+                                          {
+                                              "title":  "Six Characters",
+                                              "text":  "Amp, Fuzz, Heavy, Bass, Vocal and Shatter: from a classic amp and cab to wavefolding and bit-crushing."
+                                          },
+                                          {
+                                              "title":  "The Portal",
+                                              "text":  "One XY pad for depth and tone. Push past 65% and the Rift cracks open."
+                                          },
+                                          {
+                                              "title":  "Time",
+                                              "text":  "Tempo-synced motion from 4 bars to 1/32, in Smooth, Sweep, Tick and Drift shapes."
+                                          },
+                                          {
+                                              "title":  "Echo",
+                                              "text":  "Ping-pong repeats that darken and step back while you play, with tape-style Warp."
+                                          }
+                                      ],
+                         "version":  "0.5.0",
+                         "releaseDate":  "2026-11-30",
+                         "icon":  "icons/typhon.png",
+                         "accent":  "#e8743b",
+                         "formats":  [
+                                         "VST3",
+                                         "Standalone"
+                                     ],
+                         "downloads":  {
+                                           "win":  {
+                                                       "url":  "",
+                                                       "sha256":  "ad8dc79c0e64083fd2735748611f2be3f4d71f6ef09752b89b2dbe7d39c068dc",
+                                                       "sizeBytes":  7201438
+                                                   }
+                                       },
+                         "vst3Bundle":  "Typhon Distortion.vst3",
+                         "standaloneExe":  "Typhon Distortion.exe",
+                         "requiresLicense":  true,
+                         "checkoutUrl":  "",
+                         "lemonSqueezyProductId":  null,
+                         "changelog":  [
+                                           {
+                                               "version":  "0.5.0",
+                                               "date":  "2026-11-30",
+                                               "notes":  [
+                                                             "First release in the Santeo Software Center."
+                                                         ]
+                                           }
+                                       ]
+                     }
+                 ]
+}
