@@ -73,6 +73,65 @@
                                                          ]
                                            }
                                        ]
+                     },
+                     {
+                         "id":  "breeze-compressor",
+                         "name":  "Breeze Compressor",
+                         "category":  "Compressor",
+                         "tagline":  "A tube channel strip built around an optical compressor.",
+                         "description":  "An opto compressor and tube channel strip. Set the Threshold and Ratio, shape it with Attack and Release, and let the Tube stages and the Weight and Air shelves finish the sound. A modelled opto cell keeps vocals and buses smooth and settled, and the stage breathes with the compression.",
+                         "features":  [
+                                          {
+                                              "title":  "Opto Cell",
+                                              "text":  "Program-dependent attack and a two-stage release that remembers long, loud passages. Turn Opto down for a clean, predictable compressor."
+                                          },
+                                          {
+                                              "title":  "Tube Stages",
+                                              "text":  "Input and output tubes at 2x oversampling: warm second harmonics at moderate drive, clearly driven at full."
+                                          },
+                                          {
+                                              "title":  "Sidechain and Tone",
+                                              "text":  "SC filter, de-ess and stereo link, broad Weight and Air shelves, and Mix for parallel compression."
+                                          },
+                                          {
+                                              "title":  "A Stage That Breathes",
+                                              "text":  "A flowing video that moves and changes colour with the compression, 31 factory presets and A/B compare."
+                                          }
+                                      ],
+                         "version":  "0.5.0",
+                         "releaseDate":  "2026-12-04",
+                         "icon":  "icons/breeze.png",
+                         "accent":  "#5ca9dd",
+                         "formats":  [
+                                         "VST3",
+                                         "Standalone"
+                                     ],
+                         "downloads":  {
+                                           "win":  {
+                                                       "url":  "https://github.com/sandervarhaug/santeo-catalog/releases/download/breeze-compressor-v0.5.0/breeze-compressor-0.5.0-win64.zip",
+                                                       "sha256":  "54c76ba9f06cbc645c55448053daa45a603249e864c360bed8e6af7c8be98af6",
+                                                       "sizeBytes":  19684930
+                                                   }
+                                       },
+                         "vst3Bundle":  "Breeze Compressor.vst3",
+                         "standaloneExe":  "Breeze Compressor.exe",
+                         "requiresLicense":  true,
+                         "price":  {
+                                       "amount":  39,
+                                       "currency":  "USD"
+                                   },
+                         "checkoutUrl":  "https://buy.polar.sh/polar_cl_5SS5ovxkydB5pq4hiO4hPEPmcAcwKAXMXCYOj0eycDb",
+                         "polarOrganizationId":  "5614bc79-7695-4518-ba1f-e06583a0f1e2",
+                         "polarBenefitId":  "7e7dc0b1-edde-4e45-b88e-1d8e542ed351",
+                         "changelog":  [
+                                           {
+                                               "version":  "0.5.0",
+                                               "date":  "2026-12-04",
+                                               "notes":  [
+                                                             "First release in the Santeo Software Center. Without an activated key Breeze runs in demo mode: a short silence every 45 seconds."
+                                                         ]
+                                           }
+                                       ]
                      }
                  ]
 }
